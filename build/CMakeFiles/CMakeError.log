@@ -1,0 +1,45 @@
+Detecting C compiler ABI info failed to compile with the following output:
+Change Dir: /home/root/serial_mapper/build/CMakeFiles/CMakeScratch/TryCompile-8X8BQs
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_aeb4c/fast && No such file or directory
+Generator: execution of make failed. Make command was: /usr/bin/gmake -f Makefile cmTC_aeb4c/fast && 
+
+
+
+Determining if the C compiler works failed with the following output:
+Change Dir: /home/root/serial_mapper/build/CMakeFiles/CMakeScratch/TryCompile-BPtFbs
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_d4015/fast && No such file or directory
+Generator: execution of make failed. Make command was: /usr/bin/gmake -f Makefile cmTC_d4015/fast && 
+
+
+Detecting C compiler ABI info failed to compile with the following output:
+Change Dir: /home/root/serial_mapper/build/CMakeFiles/CMakeScratch/TryCompile-BTmOoP
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_e10e0/fast && No such file or directory
+Generator: execution of make failed. Make command was: /usr/bin/gmake -f Makefile cmTC_e10e0/fast && 
+
+
+
+Determining if the C compiler works failed with the following output:
+Change Dir: /home/root/serial_mapper/build/CMakeFiles/CMakeScratch/TryCompile-UuPIuT
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_13391/fast && No such file or directory
+Generator: execution of make failed. Make command was: /usr/bin/gmake -f Makefile cmTC_13391/fast && 
+
+
+Detecting C compiler ABI info failed to compile with the following output:
+Change Dir: /home/root/serial_mapper/build/CMakeFiles/CMakeScratch/TryCompile-GzKulK
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_49670/fast && No such file or directory
+Generator: execution of make failed. Make command was: /usr/bin/gmake -f Makefile cmTC_49670/fast && 
+
+
+
+Determining if the C compiler works failed with the following output:
+Change Dir: /home/root/serial_mapper/build/CMakeFiles/CMakeScratch/TryCompile-PsQifY
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_877f1/fast && No such file or directory
+Generator: execution of make failed. Make command was: /usr/bin/gmake -f Makefile cmTC_877f1/fast && 
+
+

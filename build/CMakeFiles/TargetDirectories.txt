@@ -1,0 +1,3 @@
+/home/vicharak/Desktop/serial_mapper/build/CMakeFiles/serial_mapper.dir
+/home/vicharak/Desktop/serial_mapper/build/CMakeFiles/edit_cache.dir
+/home/vicharak/Desktop/serial_mapper/build/CMakeFiles/rebuild_cache.dir
